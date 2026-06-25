@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the article and the archived software."
+title: "q-eAON: a quantitative evolutionary adverse outcome pathway network for carcinogenicity"
+authors:
+  - family-names: Sarigiannis
+    given-names: Dimosthenis A.
+  - family-names: Pienta
+    given-names: Kenneth J.
+version: 1.0.0
+date-released: 2026-01-01
+license: MIT
+repository-code: "https://github.com/Spyros-SBML/eaon-carcinogenicity-model"
+abstract: >
+  Reference implementation of the minimal three-state q-eAON model used in the
+  manuscript "Evolutionary adverse outcome pathway networks for
+  somatic-selection-based carcinogenicity risk assessment". Reproduces Figure 5
+  and Supplementary Table 2.

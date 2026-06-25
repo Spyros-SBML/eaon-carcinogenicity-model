@@ -1,0 +1,7 @@
+scenario,static_AOP_AON_percent,q_eAON_percent
+baseline,0.4,0.4
+I,4.3,4.3
+P,0.4,8.9
+I+P,4.3,64.6
+I->P,1.7,7.9
+P->I,1.7,4.6

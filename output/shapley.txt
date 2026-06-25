@@ -1,0 +1,6 @@
+Mixture (I+P) Shapley apportionment of risk above background
+background risk        : 0.36%
+mixture total risk     : 64.59%
+phi_I (initiator)      : 29.81%
+phi_P (promoter)       : 34.41%
+promoter share         : 53.6%
